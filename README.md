@@ -536,7 +536,7 @@ If you use this work in academic research, please cite:
 @software{upi_fraud_detection,
   author = {RajeebLochan},
   title = {UPI Transaction Fraud Detection System},
-  year = {2024},
+  year = {2025},
   url = {https://github.com/RajeebLochan/UPI-Fraud-Detection}
 }
 ```
